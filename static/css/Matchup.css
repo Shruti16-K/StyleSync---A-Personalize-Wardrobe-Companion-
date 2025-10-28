@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;   
+}
+.nav{
+    width: 30%;
+    height: 3%;
+    display: flex;
+    flex-direction: row;
+    gap: 3vw;
+    position: absolute;
+    top: 2vw;
+    left: 70vw;
+    color: white;
+    font-family: "Lora", serif;
+    /* font-family: "Fraunces", serif; */
+    font-size: 1.4rem;
+    font-style: normal;
+    z-index: 2;
+  }
+.Logo{
+    /* margin-left: 80vw; */
+    /* margin-right: 70vw; */
+    position: absolute;
+    right: 85vw;
+    margin-top: -2vw;
+    font-size: 3vw;
+    font-family: "Higuen";
+    color: white;
+    z-index: 1;
+}
+
+.main{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    background-image: linear-gradient(#C5AE9B, white);
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(25%, 1fr));
+    grid-auto-rows: minmax(10%, auto);
+    grid-auto-columns: minmax(10%, auto);
+}
+.form-bg{
+    position: absolute;
+    width: 70%;
+    height: 8%;
+    background-color: white;
+    top: 11%;
+    left: 30%;
+}
+.line{
+    position: absolute;
+    width: 68%;
+    height: 1%;
+    background-color: #916E52;
+    top: 19%;
+    left: 32%;
+}
+.form-section {
+    position: absolute;
+    width: 70%;
+    top: 10%;
+    left: 30%;
+    padding: 0;
+    margin-bottom: 20px;
+}
+.form-section input, .form-section select {
+    padding: 1.2%;
+    margin: 1% 6%;
+    border: none;
+    background-color: transparent;
+    width: calc(100% 22px);
+    color: #916E52;
+    font-family: "Higuen";
+    cursor: pointer;
+}
+.form-section button {
+    appearance: none;
+    background-color: transparent;
+    color: #C5AE9B;
+    font-family: "Lora";
+    font-size: large;
+    font-weight: bold;
+    padding: 0.8% 1%;
+    margin: 0% 2%;
+    border: 1px solid #C5AE9B;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.form-section button:active{
+    /* background-color: white; */
+    color: #916E52;
+    border: 2px solid #916E52;
+    transform: scale(0.8);
+    
+}
+.content-bg{
+    width: 35%;
+    height: 100%;
+    background-color: #916E52;
+    position: absolute;
+    border-radius: 0 40% 40% 0;
+}
+.content-bg h1{
+    color: white;
+    width: 70%;
+    font-family: "Higuen";
+    position: relative;
+    top: 40%;
+    left: 5%;
+    font-size: 2.5em;
+}
+.content-bg button{
+    position: relative;
+    top: 45%;
+    left: 20%;
+    padding: 2% 4%;
+    background-color: transparent;
+    font-family: "Higuen";
+    border: 2px solid white;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+}
+.content-bg button:active{
+    background-color: white;
+    color: #916E52;
+    border: 2px solid #916E52;
+    transform: scale(0.8);
+}
+
+.card{
+    width: 22%;
+    height: 65%;
+    background-image: linear-gradient(white, #e9d4c3);
+    position: absolute;
+    top: 27%;
+    left: 25%;
+    border-radius: 9rem;
+    opacity: 0.5;
+    border: 2px solid #C5AE9B;
+}

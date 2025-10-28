@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0; 
+}
+.nav{
+    width: 28%;
+    height: 3%;
+    display: flex;
+    flex-direction: row;
+    gap: 3vw;
+    position: absolute;
+    top: 2vw;
+    left: 70vw;
+    color: #916E52;
+    font-family: "Lora", serif;
+    /* font-family: "Fraunces", serif; */
+    font-size: 1.4rem;
+    font-style: normal;
+  }
+.Logo{
+    margin-left: -96vw;
+    margin-right: 10vw;
+    margin-top: -2vw;
+    font-size: 3vw;
+    font-family: "Higuen";
+    color: #916E52;
+  }
+.main{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    background-image: url(../images/makeupbg.png);
+    display: grid;
+    grid-template-columns: auto;
+}
+
+.content {
+    padding: 0;
+    background-color: #FFF;
+    position: relative;
+    z-index: 5;
+}
+.form-bg{
+    position: absolute;
+    width: 100%;
+    height: 9%;
+    background-color: white;
+    opacity: 0.5;
+    top: 16%;
+    left: 0;
+}
+.line{
+    position: absolute;
+    width: 99%;
+    height: 1%;
+    background-color: #916E52;
+    top: 25%;
+    left: 0.5%;
+    border-radius: 2px;
+}
+.form-section {
+    position: absolute;
+    width: 90%;
+    top: 12%;
+    left: 5%;
+    padding: 0;
+    margin-bottom: 20px;
+}
+.form-section p{
+    color: #916E52;
+}
+.form-section input, .form-section select {
+    padding: 1.2%;
+    margin: 1% 8%;
+    border: none;
+    background-color: transparent;
+    width: calc(100% 22px);
+    color: #916E52;
+    font-family: "Higuen";
+    cursor: pointer;
+}
+.form-section button {
+    appearance: none;
+    background-color: transparent;
+    color: #C5AE9B;
+    font-family: "Lora";
+    font-size: large;
+    font-weight: bold;
+    padding: 1% 1.5%;
+    margin: 0% 4%;
+    border: 1px solid #C5AE9B;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.form-section button:active{
+    color: #916E52;
+    border: 2px solid #916E52;
+    transform: scale(0.8);
+}
+
+.results {
+    position: absolute;
+    width: 25%;
+    height: 400px;
+    left: 5%;
+    top: 30%;
+    text-align: center;
+}
+.makeup-box{
+    width: 90%;
+    height: 23%;
+    margin: 5% 0;
+    padding: 3%;
+    background-color: white;
+    border-radius: 3rem 0;
+    border: 1px solid #C5AE9B;
+    color: #916E52;
+    font-family: "Higuen";
+    font-size: larger;
+    font-weight: bold;
+}
+.makeup-box p{
+    position: relative;
+    top: 40%;
+}
+/* .suggested-shades{
+    width: 70%;
+    height: 30rem;
+    position: absolute;
+    left: 30%;
+    top: 35%;
+} */
+/* .shades{
+    width: 50%;
+    height: 50%;
+    position: relative;
+    left: 40%;
+    top: 40%;
+    background: #916E52;
+    margin: 1%;
+} */
+#F-shade{
+    width: 20%;
+    height: 50%;
+    position: relative;
+    left: 30%;
+    top: 99%;
+    margin: 1%;
+    /* background-color: #DEC7A1; */
+    border-radius: 1.5rem; 
+}
+#C-shade{
+    width: 20%;
+    height: 50%;
+    position: relative;
+    left: 30%;
+    top: 63%;
+    margin: 1%;
+    /* background-color: #DEC7A1; */
+    border-radius: 1.5rem; 
+}
+#lip-shade{
+    width: 50%;
+    height: 50%;
+    position: relative;
+    left: 30%;
+    top: 25%;
+    margin: 1%;
+    background-color: white;
+    opacity: 0.6;
+    border-radius: 1.5rem;
+}
+#lips{
+    width: 5%;
+    height: 80%;
+    position: relative;
+    /* background: rgb(235, 129, 146); */
+    left: 3%;
+    padding: 1%;
+    margin: 0.5%;
+    border-radius: 1.5rem;
+}

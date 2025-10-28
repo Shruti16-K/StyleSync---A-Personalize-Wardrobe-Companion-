@@ -1,0 +1,115 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="{% static 'css/Home.css' %}"> -->
+    <link rel="stylesheet" href="{% static 'css/Makeup.css' %}">
+    <title>Makeup</title>
+</head>
+
+<body>
+    <div class="main">
+        <div class="nav">
+            <style>a {text-decoration: none; color: inherit;}</style>
+            
+            <a href="{% url 'Home' %}">
+                <div class="home" style="text-decoration: none;">Home</div>
+            </a>
+            <a href="{% url 'KnowYourself' %}">
+                <div class="KYS">Know Yourself</div>
+            </a>
+            <a href="{% url 'About' %}">
+                <div class="about">About</div>
+            </a>
+            <div class="Logo">StyleSync</div>
+        </div>
+        <div class= "form-bg"></div>
+        <div class="line"></div>
+        <div class="form-section">
+            <p>Fill in your details to get personalized makeup shade suggestions:</p>
+        <form method="GET" action="{% url 'makeup_suggestions' %}">
+            <select id="undertone">
+                <option value="">Select Your Undertone</option>
+                <option value="cool">Cool</option>
+                <option value="warm">Warm</option>
+                <option value="neutral">Neutral</option>
+            </select>
+            <select id="skinTone">
+                <option value="">Select Your Skin Tone</option>
+                <option value="light">Light</option>
+                <option value="medium">Medium</option>
+                <option value="dark">Dark</option>
+            </select>
+            <button type="submit">Get Suggestions</button>
+        </form>
+        </div>
+
+        <div class="results" id="suggestions">
+            <!-- Suggestions will appear here -->
+            <div class="makeup-box" id="base-shade"><p>Base Shade</p></div>
+            <div class="makeup-box" id="concealer"><p>Concealer</p></div>
+            <div class="makeup-box" id="lipstick"><p>Lipstick</p></div>
+        </div>
+
+        <div class="shades" id="F-shade">
+            {% if base_shades %}
+                {% for shade in base_shades %}
+                    <div class="shade" style="background-color: {{ shade.BaseHexcode }};">
+                        <p>{{ shade.base_shade }}</p>
+                    </div>
+                {% endfor %}
+            {% else %}
+                <p>No foundation shades available</p>
+            {% endif %}
+        </div>
+
+        <div class="shades" id="C-shade">
+            {% if concealer_shade %}
+                {% for shade in concealers %}
+                    <div class="shade" style="background-color: {{ shade.ConcealerHexcode }};">
+                        {{ shade.concealer_shade }}
+                    </div>
+                {% endfor %}
+            {% else %}
+                <p>No concealer shades available</p>
+            {% endif %}
+        </div>
+
+        <div class="shades" id="lip-shade">
+            <div id="lips">
+            {% if lipstick_shade %}
+                {% for shade in lipstick_shade %}
+                    <div class="shade" style="background-color: {{ shade.LipstickHexcode }};">
+                        {{ shade.lipstick_shade }}
+                    </div>
+                {% endfor %}
+            {% else %}
+                <p>No lipstick shades available</p>
+            {% endif %}
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- <script>
+      function getMakeupSuggestions() {
+          var skinTone = document.getElementById('skinTone').value;
+          var skinType = document.getElementById('skinType').value;
+          var suggestionsDiv = document.getElementById('suggestions');
+      
+          // Placeholder function for demonstration purposes
+          if (skinTone && skinType) {
+              suggestionsDiv.innerHTML = '<div>Your personalized makeup shades for a ' + skinTone + ', ' + skinType + ' skin type will be displayed here.</div>';
+          } else {
+              suggestionsDiv.innerHTML = '<div>Please select both your skin tone and skin type to get suggestions.</div>';
+          }
+      }
+      </script> -->
+</body>
+
+</html>

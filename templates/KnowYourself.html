@@ -1,0 +1,68 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- <link rel="stylesheet" href="{% static 'css/KnowYs.css' %}"> -->
+  <link rel="stylesheet" href="{% static 'css/About.css' %}">
+  <link href="https://fonts.googleapis.com/css?family=Lora:regular,500,600,700,italic,500italic,600italic,700italic" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <title>StyleSync</title>
+</head>
+
+<body>
+  <div class="section1" style="overflow: hidden;">
+    <div class="Whiteup"></div>
+    <img src="{% static 'images/BdWd.png' %}" alt="" style="width: 24vw; height: 20vh; position: absolute; top: 82%; left: -6%" id="downdiv">
+    <div class="nav">
+        <div class="acc"><img src="{% static 'images/AccBrown.png' %}" alt="AccBtn" style="width: 2vw;"></div>
+        <style>
+          a {
+            text-decoration: none; 
+            color: inherit; 
+          }
+        </style>
+        <a href="{% url 'Home' %}"><div class="home" style="text-decoration: none;">Home</div></a>
+        <a href="{% url 'KnowYourself' %}"><div class="KYS">Know Yourself</div></a>
+        <a href="{% url 'About' %}"><div class="about">About</div></a>
+        <div class="Logo" >StyleSync</div>
+        <div class="Login">Signup/Login</div>
+    </div>
+    <div class="info">
+      <h1>Determining Your Undertone</h1>
+      <p>
+        Identifying your skin tone and undertone is crucial when it comes to dressing for your complexion. Checking the colour of your veins is an easy way to determine whether you have cool or warm undertones. Blue or purple veins indicate a cool undertone, while green veins indicate a warm undertone. Trying on jewellery in different tones can also help identify your undertones - gold tones are best suited for warm-toned skin, while silver tones complement cooler skin tones better.
+      </p>
+      <h1>Determining Your Body Type</h1>
+      <p>
+        The body type is a key factor in determining the best clothes to wear. Knowing your body type and shape can be very helpful because now you would know what certain type of clothing can enhance your features best. It can also help you simply avoid those that won't flatter you much.
+      </p>
+    </div>
+    <div class="cont-bg"></div>
+    <style>
+      .items a{
+        text-decoration: none;
+        position: relative;
+        top: 40%;
+        left: 20%;
+        font-size: x-large;
+        font-family: 'Higuen';
+        font-weight: bolder;
+        text-align: center;
+      }
+    </style>
+    <div class="links-cont">
+      <div class="items" id="item1"><a href="https://www.healthline.com/health/beauty-skin-care/skin-undertones">Know Your Undertone</a></div>
+      <div class="items" id="item2"><a href="https://www.purplle.com/magazine/article/how-to-select-perfect-foundation-shade-for-your-skin-tone">Know Your Skintone
+        </a></div>
+      <div class="items" id="item3"><a href="https://condorstraps.com/guides/how-to-match-accessories-to-your-outfit" style="left: 12%;">Accessorizing
+        </a></div>
+      <div class="items" id="item4"><a href="https://www.medicalnewstoday.com/articles/body-types#body-type-definition">Know Your Bodytype
+        </a></div>
+    </div>
+    
+  </div>
+  
+</body>
+</html>

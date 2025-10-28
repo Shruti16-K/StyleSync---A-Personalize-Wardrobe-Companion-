@@ -1,0 +1,75 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="{% static 'css/Home.css' %}"> -->
+    <link rel="stylesheet" href="{% static 'css/Accessories.css' %}">
+    <title>Matchup</title>
+</head>
+
+<body>
+    <div class="main">
+        <style>
+            a {text-decoration: none; color: inherit;}
+        </style>
+        <div class="nav">
+            {% comment %} 
+            <div class="acc"><img src="{% static 'images/AccBrown.png' %}" alt="AccBtn" style="width: 2vw;"></div>
+            
+            <a href="{% url 'KnowYourself' %}">
+                <div class="KYS">Know Yourself</div>
+            </a>
+            <a href="{% url 'About' %}">
+                <div class="about">About</div>
+            </a>
+            
+            <div class="Login">Signup/Login</div>
+            <div class="Whiteup"></div>
+         {% endcomment %}
+        <a href="{% url 'Home' %}">
+            <div class="home" style="text-decoration: none;">Home</div>
+        </a>
+        <div class="Logo">StyleSync</div>
+        </div>
+        <input type="checkbox"
+               id="switch"
+               class="checkbox"/>
+                
+        <label for="switch"
+               class="toggle">
+            <p class="footwear">Footwears</p>
+            <p class="bags">Bags</p>
+        </label>
+        <div class= "form-bg"></div>
+        <div class="line"></div>
+        <div class="form-section">
+            <select id="gender">
+                <option value="">Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+            <select id="season">
+                <option value="">Select Season</option>
+                <option value="Winter">Winter</option>
+                <option value="Summer">Summer</option>
+                <option value="Rainy">Rainy</option>
+                
+            </select>
+            <select id="formality">
+                <option value="">Formality</option>
+                <option value="Formal">Formal</option>
+                <option value="Casual">Casual</option>
+                <option value="Fancy">Fancy</option>
+            </select>
+             
+            <button onclick="getMakeupSuggestions()">Get Suggestions</button>
+        </div>
+
+        <div class="card"></div>
+    </div>
+
+</body>
+</html>    

@@ -1,0 +1,54 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{% static 'css/About.css' %}">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <title>StyleSync</title>
+</head>
+
+<body>
+  <div class="section1">
+    <div class="Whiteup"></div>
+    <img src="{% static 'images/BdWd.png' %}" alt="" style="width: 22vw; height: 20vh; position: absolute; top: 82%; left: -6%" id="downdiv">
+    <!-- <div class="Whitedown"></div> -->
+    
+    <div class="nav">
+        <div class="acc"><img src="{% static 'images/AccBrown.png' %}" alt="AccBtn" style="width: 2vw;"></div>
+        <style>
+          a {
+            text-decoration: none; /* Remove underline */
+            color: inherit; /* Inherit color from parent */
+          }
+        </style>
+        <a href="{% url 'Home' %}"><div class="home" style="text-decoration: none;">Home</div></a>
+        <a href="{% url 'KnowYourself' %}"><div class="KYS">Know Yourself</div></a>
+        <a href="{% url 'About' %}"><div class="about">About</div></a>
+        <div class="Logo" >StyleSync</div>
+        <div class="Login">Signup/Login</div>
+    </div>
+    <style>
+    @keyframes fadeOut{
+    20% {opacity: 0;}
+    100% {opacity: 1;}
+    }
+    </style>
+    <h1 style="width: 40%; font-family: 'lora'; color: white; position: relative; top: 20%; left: 5%; animation: fadeOut 3s;">The Team Members</h1>
+  
+    <div class="aboutUs">
+    <div id = "memb-img1" class="membs">Shruti</div>
+    <div id = "img-bg1"><p class="names">Shruti Kondekar</p></div>
+    <div id = "memb-img2" class="membs">Aaysha</div>
+    <div id = "img-bg2"><p class="names">Aaysha Sheikh</p></div>
+    <div id = "memb-img3" class="membs">Iqra</div>
+    <div id = "img-bg3"><p class="names">Iqra Siddiqui</p></div>
+    <div id = "memb-img4" class="membs">Vaidhavi</div>
+    <div id = "img-bg4"><p class="names">Vaidhavi Mukkawar</p></div>  
+  </div>
+        
+</div>  
+    
+</body>
+</html>

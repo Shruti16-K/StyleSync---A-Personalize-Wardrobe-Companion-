@@ -1,0 +1,68 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="{% static 'css/Home.css' %}"> -->
+    <link rel="stylesheet" href="{% static 'css/Matchup.css' %}">
+    <title>Matchup</title>
+</head>
+
+<body>
+    <div class="main">
+        <div class="nav">
+            {% comment %} <div class="acc"><img src="{% static 'images/AccBrown.png' %}" alt="AccBtn" style="width: 2vw;"></div> {% endcomment %}
+            <style>
+                a {text-decoration: none; color: inherit;}
+            </style>
+            <a href="{% url 'Home' %}">
+                <div class="home" style="text-decoration: none;">Home</div>
+            </a>
+            <a href="{% url 'KnowYourself' %}">
+                <div class="KYS">Know Yourself</div>
+            </a>
+            <a href="{% url 'About' %}">
+                <div class="about">About</div>
+            </a>
+            <div class="Logo">StyleSync</div>
+            {% comment %} <div class="Login">Signup/Login</div> {% endcomment %}
+            {% comment %} <div class="Whiteup"></div> {% endcomment %}
+        </div>
+        <div class= "form-bg"></div>
+        <div class="line"></div>
+        <div class="form-section">
+            <select id="gender">
+                <option value="">Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+            <select id="bodytype">
+                <option value="">Select Your Bodytype</option>
+                <option value="Round">Round</option>
+                <option value="Pear">Pear</option>
+                <option value="Triangle">Triangle</option>
+                <option value="InvertedTriangle">Inverted Triangle</option>
+                <option value="Rectangular">Rectangular</option>
+                <option value="Hourglass">Hourglass</option>
+            </select>
+            <select id="height">
+                <option value="">Your Height</option>
+                <option value="short">Short</option>
+                <option value="medium">Medium</option>
+                <option value="tall">Tall</option>
+            </select>
+             
+            <button onclick="getMakeupSuggestions()">Get Suggestions</button>
+        </div>
+
+        <div class="content-bg">
+            <h1>Find Fasion that Speaks to Your Personality</h1>
+            <button>Next</button>
+        </div>
+        <div class="card"></div>
+    </div>
+
+</body>
+</html>    

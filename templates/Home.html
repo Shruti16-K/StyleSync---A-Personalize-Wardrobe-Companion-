@@ -1,0 +1,69 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"  type="text/css" href="{% static 'css/Home.css' %}">
+    <title>StyleSync</title>
+</head>
+<body>
+    <div class="section1">
+        <!-- <img src="{% static 'images/Brown1.png' %}" alt=""> -->
+        <div class="nav">
+            <div class="acc"><img src="{% static 'images/AccBrown.png' %}" alt="AccBtn" style="width: 2vw;"></div>
+            <div class="home">Home</div>
+            <div class="KYS"><a href="KnowYourself/" style="text-decoration: none; color: white;"><p>Know Yourself</p></a></div>
+            <div class="about"><a href="About/" style="text-decoration: none; color: white;"><p>About</p></a></div>
+            <div class="Logo" >StyleSync</div>
+            <div class="Login"><a href="Signup/" style="text-decoration: none; color: white;"><p>Signup/Login</p></a></div>
+        </div>
+        <div class="Brownup"></div>
+        <div class="Whiteup"></div>
+        <div class="Browndown"></div>
+        <div class="Whitedown"></div>
+        <div class="imgfront"></div>
+        <div class="line"></div>
+        <div class="para">
+            <p>Elevate Your Style</p>
+            <button type="button"   id="TakeSurvey">Take Survey</button>
+        </div>
+    </div>
+    <div class="section2">
+        <div class="features">
+            <div class="f1"><p class="ftr2">Color Duo</p></div>
+            <div class="f2">
+                <p class="ftr">Features</p>
+            </div>
+            <style>
+                a{text-decoration: none; color: white;}
+            </style>
+            <div class="f3">
+                <a href="Yourcolor/">
+                    <p class="ftr2"  style="padding-top: 5rem;">Your Color</p>
+                </a>
+            </div>
+            <div class="f4">
+                <p class="ftr2" style="padding-top: 5rem;">Style</p>
+            </div>
+            <div class="f5">
+                <a href="Makeup/"><p class="ftr2"  style="padding-top: 5rem;">MakeUp</p></a>
+            </div>
+            <div class="f6">
+                <a href="shoes/" style="text-decoration: none; color: white;">
+                    <p class="ftr2"  style="padding-top: 5rem;">Accessories</p>
+                </a>
+            </div>
+            <div class="f7">
+                <a href="Matchup/"><p class="ftr2"  style="padding-top: 5rem;">MatchUp</p></a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

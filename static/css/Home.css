@@ -1,0 +1,283 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.section1{
+    width: 100%;
+    height: 100vh;
+    background-color: #C5AE9B;
+}
+
+.Brownup{
+    width: 36vh;
+    height: 34%;
+    background-color: #916E52;
+    position: absolute;
+    top: 2rem;
+    left: 84%;
+    border-top-left-radius: 50%;
+    border-bottom-left-radius: 50%;
+    border-top-right-radius: 0%;
+    border-bottom-right-radius: 0%;
+
+}
+
+.Whiteup{
+    width: 36vh;
+    height: 34%;
+    background: none;
+    border: 0.3vh solid;
+    border-color: white;
+    position: absolute;
+    top: -8.2rem;
+    left: 84%;
+    border-top-left-radius: 50%;
+    border-bottom-left-radius: 50%;
+    border-top-right-radius: 0%;
+    border-bottom-right-radius: 0%;
+}
+
+.Browndown{
+    width: 25%;
+    height: 19%;
+    background-color: #916E52;
+    position: absolute;
+    top: 30rem;
+    left: 0%;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 13vw;
+    border-bottom-right-radius: 0%;
+    z-index: 1;
+
+}
+
+.Whitedown{
+    width: 24%;
+    height: 28%;
+    background: none;
+    border: 0.3vh solid;
+    border-color: white;
+    position: absolute;
+    top: 26.8rem;
+    left: -5%;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 11vw;
+    border-bottom-right-radius: 0;
+    z-index: 2;
+}
+
+#jacket{
+    width: 23%;
+    position: relative;
+    left: 47rem;
+    top: 5rem;
+}
+
+.imgfront{
+    width: 25%;
+    height: 67%;
+    position: relative;
+    left: 45rem;
+    top: 7rem;
+    background-image: url('../images/jacket.png');
+    background-size: 99% 99%;
+    border-top-left-radius: 48%;
+    border-top-right-radius: 48%;
+    background-repeat: no-repeat;
+}
+
+.line{
+    width: 72rem;
+    height: 0.2vh;
+    background-color: white;
+    position: relative;
+    top: 25vh;
+    left: 4vw;
+    z-index: 6;
+}
+
+.nav{
+    width: 90%;
+    height: 3%;
+    display: flex;
+    flex-direction: row;
+    gap: 3vw;
+    position: absolute;
+    top: 2vw;
+    left: 1vw;
+    color: white;
+    font-family: "Lora", serif;
+    /* font-family: "Fraunces", serif; */
+    font-size: 1.4rem;
+    font-style: normal;
+}
+
+.Logo{
+    margin-left: 10vw;
+    margin-right: 10vw;
+    margin-top: -1vw;
+    font-size: 3vw;
+    font-family: "Higuen", serif;
+    color: #916E52;
+}
+
+.para{
+    width: 32%;
+    height: 67%;
+    position: absolute;
+    top: 17vh;
+    left: 21vw;
+    font-size: 5rem;
+    font-family: "Higuen", serif;
+    color: white;
+}
+.Login{
+    text-decoration: none;
+}
+
+#TakeSurvey{
+    width: 15rem;
+    height: 4rem;
+    font-size: 2.5vw;
+    font-family: "Lora", serif;
+    color: white;
+    background-color: #916E52;
+    border: none;
+    border-radius: 2vh;
+}
+
+.section2{
+    width: 100%;
+    height: 38rem;
+    background-color:#C5AE9B;
+    /* display: grid;
+    grid-template-columns: 24.98% 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;*/
+    position: relative;
+    z-index: 5;
+} 
+
+/* .leftRect{
+    grid-row-start: 1;
+    grid-row-end: 4;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    background-color: #916E52;
+    border-top-right-radius: 2%;
+    z-index: 3;
+} */
+
+.features{
+    width: 80%;
+    height: 80%;
+    background-color: white;
+    display: grid;
+    position: relative;
+    top: 12%;
+    left: 9%;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1vw;
+}
+
+.f1{
+    grid-row-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    /* background-color: #916E52; */
+    background-image: url('../images/Brownshirt.png');
+    background-size: cover;
+    color: white;
+    font-size: 5rem;
+    font-family: "Lora", serif;
+    text-align: center;
+    opacity: 0.6;
+}
+
+.f2{
+    grid-row-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 2;
+    grid-column-end: 5;
+    background-color: #916E52;
+}
+
+.ftr{
+    color: white;
+    font-size: 9rem;
+    font-family: "Fraunces", serif;
+    text-align: center;
+}
+
+.ftr2{
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding-top: 3rem;
+    font-size: 3rem;
+    text-align: center;
+    font-family: Lora;
+}
+
+.f3{
+    grid-row-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 5;
+    grid-column-end: 7;
+    background-color: #916E52;
+    background-image: url('../images/f2imagecrop.png');
+    background-size: cover;
+    color: white;
+    font-size: 5rem;
+    font-family: "Lora", serif;
+    text-align: center;
+    opacity: 0.6;
+}
+
+.f4{
+    grid-row-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 1;
+    grid-column-end: 2;
+    background-color: #916E52;
+    background-image: url('../images/f4img.png');
+    background-size: cover;
+    opacity: 0.6;
+}
+
+.f5{
+    grid-row-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 2;
+    grid-column-end: 4;
+    background-color: #916E52;
+    background-image: url('../images/f5img.png');
+    background-size: cover;
+    opacity: 0.6;
+}
+
+.f6{
+    grid-row-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 4;
+    grid-column-end: 6;
+    background-color: #916E52;
+    background-image: url('../images/f6img.png');
+    background-size: cover;
+    opacity: 0.6;
+}
+
+.f7{
+    grid-row-start: 2;
+    grid-row-end: 3;
+    grid-column-start: 6;
+    grid-column-end: 7;
+    background-color: #916E52;
+    background-image: url('../images/f7img.png');
+    background-size: cover;
+    opacity: 0.6;
+}

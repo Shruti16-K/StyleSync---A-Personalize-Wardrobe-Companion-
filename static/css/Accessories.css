@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0; 
+}
+.nav{
+    width: 20%;
+    height: 3%;
+    display: flex;
+    flex-direction: row;
+    gap: 3vw;
+    position: absolute;
+    top: 2vw;
+    left: 1vw;
+    color: #916E52;
+    font-family: "Lora", serif;
+    /* font-family: "Fraunces", serif; */
+    font-size: 1.4rem;
+    font-style: normal;
+}
+.Logo{
+    margin-left: 77vw;
+    /* margin-right: 10vw; */
+    margin-top: -2vw;
+    font-size: 3vw;
+    font-family: "Higuen";
+    color: #916E52;
+}
+.main{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    background-image: linear-gradient(#C5AE9B, white);
+    display: grid;
+    grid-template-columns: auto;
+}
+/* *********************Toggle******************* */
+.toggle {
+    position : relative ;
+    display : inline-block;
+    top: 12%;
+    left: 40%;
+    width : 20%;
+    height : 8%;
+    background-color: #916E52;
+    border-radius: 30px;
+    border: 2px solid white;
+}
+.toggle:after {
+    content: '';
+    position: absolute;
+    width: 50%;
+    height: 90%;
+    border-radius: 5rem;
+    background-color: white;
+    top: 2px; 
+    left: 0.5px;
+    transition:  all 1s;
+}
+/* Toggle text */
+p {
+    font-family: "Higuen";
+    font-weight: bold;
+    color: #C5AE9B;
+}    
+/* Checkbox checked effect */
+.checkbox:checked + .toggle::after{
+    left : 50%; 
+    color: #916E52;
+}       
+/* Checkbox checked toggle label bg color */
+.checkbox:checked + .toggle {
+    color: #916E52;
+}
+/* Checkbox vanished */
+.checkbox { 
+    display : none;
+}
+/* ************************************************** */
+.form-bg{
+    position: absolute;
+    width: 100%;
+    height: 8%;
+    background-color: white;
+    top: 22%;
+    left: 0;
+}
+.line{
+    position: absolute;
+    width: 99%;
+    height: 1%;
+    background-color: #916E52;
+    top: 31%;
+    left: 0.5%;
+    border-radius: 2px;
+}
+.form-section {
+    position: absolute;
+    width: 90%;
+    top: 20%;
+    left: 5%;
+    padding: 0;
+    margin-bottom: 20px;
+}
+.form-section input, .form-section select {
+    padding: 1.2%;
+    margin: 1% 7%;
+    border: none;
+    background-color: transparent;
+    width: calc(100% 22px);
+    color: #916E52;
+    font-family: "Higuen";
+    font-size: large;
+    cursor: pointer;
+}
+.form-section button {
+    appearance: none;
+    background-color: transparent;
+    color: #C5AE9B;
+    font-family: "Lora";
+    font-size: large;
+    font-weight: bold;
+    padding: 0.7% 1.5%;
+    margin: 0% 3%;
+    border: 1px solid #C5AE9B;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.form-section button:active{
+    color: #916E52;
+    border: 2px solid #916E52;
+    transform: scale(0.8);
+}
+.card{
+    position: absolute;
+    width: 28%;
+    height: 55%;
+    top: 36%;
+    left: 35%;
+    background-color: #916E52;
+}
